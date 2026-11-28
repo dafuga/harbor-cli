@@ -181,6 +181,30 @@ it can rotate that account's active key. Review and cancel or recreate pending
 proposals touched by the loss. Read back membership and repeat the two-approval
 rehearsal before trusting the replacement with assets.
 
+### Derive the HRBR custody keys
+
+`harbor keys derive-custody` derives the keys for the 20 HRBR genesis custody accounts from the three
+encrypted K1 keys `hrbr-one`, `hrbr-two` and `hrbr-three` (HRBR custody seed v1):
+
+| Stage | Definition |
+| --- | --- |
+| Entropy | HKDF-SHA256, input = the raw 32-byte private keys of hrbr-one, hrbr-two, hrbr-three concatenated **in that order**, salt `HRBR custody seed v1`, info `bip39-entropy`, 32 bytes |
+| Mnemonic | BIP39 English, 24 words, from that entropy; seed = BIP39 PBKDF2 with an empty passphrase |
+| Keys | BIP32 secp256k1 `m/44'/194'/0'/0/i` (the Anchor/Ledger EOS path): account n (A1 = 1 … D5 = 20) active = `i = n`, owner = `i = 100 + n`; testnet signing check = `i = 99` |
+
+```sh
+harbor keys derive-custody --out hrbr-custody-public-keys.tsv \
+  --expect PUB_K1_<hrbr-one>,PUB_K1_<hrbr-two>,PUB_K1_<hrbr-three>
+```
+
+It shows the three source public keys and checks them against `--expect`. It then asks for the three passwords and one new
+password (entered twice) for the 41 new entries `hrbr-custody-<slot>-owner|active` and `hrbr-custody-test`. It writes the
+public-key worksheet that `tools/hrbr/custody/custody.py keys` in dafuga/harbor checks. The seed, mnemonic and private keys
+are never printed or written outside the encrypted keystore. It refuses to run if any target entry exists.
+`--public-only` derives the public keys without creating entries, and `--compare <worksheet>` proves a regeneration
+matches an earlier worksheet exactly. The vectors in `src/lib/custody-seed.vectors.json` come from @noble/@scure
+reference code and are also checked by the independent Python implementation in dafuga/harbor.
+
 ### Test commands
 
 `npm run check`, `npm run compile`, and `npm test` cover the CLI and local

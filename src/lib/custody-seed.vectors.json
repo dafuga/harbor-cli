@@ -1,0 +1,289 @@
+{
+ "note": "Throwaway inputs only. Generated with @noble/hashes 1.4.0, @scure/bip39 1.3.0, @scure/bip32 1.4.0 (reference implementations). Never put real keys here.",
+ "sources_sha256_preimages": [
+  "HRBR custody throwaway test key one",
+  "HRBR custody throwaway test key two",
+  "HRBR custody throwaway test key three"
+ ],
+ "sources_hex": [
+  "22e34706800fedcf351625b45b81464f9d1d619ee95196e404a3bd3206fc6b1f",
+  "0342d6af92c847d169e962ebc9f89e7db41edbe912ff5adb7817c8df97d5f0a6",
+  "50337fb3c5e19dd1733179199d39542ba863a27878c9780c8d61430d0b61536c"
+ ],
+ "salt": "HRBR custody seed v1",
+ "info": "bip39-entropy",
+ "expected": {
+  "entropy": "90ea3fe04e6fbddf777beec8a762067e2665d3038ea363360b92ca9cc7fca824",
+  "mnemonic": "movie faint way orphan wink use target lava silly deposit light wisdom green trumpet athlete stamp glimpse raccoon tool news small wrestle party oval",
+  "seed": "c3c230c170b796d39392e7a898cb4c430e74fa7c0fa8c319ea0d916d35beaa7f5cf9d1ce4d88b0023e787574095c3381dd12b04286f6dec36ab4f49abbf49467",
+  "keys": [
+   {
+    "account": "hrbrcusta1",
+    "role": "owner",
+    "index": 101,
+    "public_key": "PUB_K1_59o52gXs96VuUC2XZ2gpsSvwbcCXLxXnnn8YfEdAfnTqG7sE5D"
+   },
+   {
+    "account": "hrbrcusta1",
+    "role": "active",
+    "index": 1,
+    "public_key": "PUB_K1_8CTVd5RKstUJJSEPZ2t1KZSHDjUe5yjQWotp54iwSTs6aTU6no"
+   },
+   {
+    "account": "hrbrcusta2",
+    "role": "owner",
+    "index": 102,
+    "public_key": "PUB_K1_6FLG3BgYfmjCarGQvEvtEEqG75TagFQFAem1hKq95VNoiKgBA6"
+   },
+   {
+    "account": "hrbrcusta2",
+    "role": "active",
+    "index": 2,
+    "public_key": "PUB_K1_7rQt333Uy7HRPyiqsaXHqqkZdsGk97YJdb6h7jsUKFMZhVQjTp"
+   },
+   {
+    "account": "hrbrcusta3",
+    "role": "owner",
+    "index": 103,
+    "public_key": "PUB_K1_6JZfHAdx3ktd53miAuhuQbL2yMJqLFmpCVfJQo4wtfjcLaesBA"
+   },
+   {
+    "account": "hrbrcusta3",
+    "role": "active",
+    "index": 3,
+    "public_key": "PUB_K1_89sjai8QbMBcHGR6FUiibKZpXpGkupgZ96xxsh6XCAzJiTbDsu"
+   },
+   {
+    "account": "hrbrcusta4",
+    "role": "owner",
+    "index": 104,
+    "public_key": "PUB_K1_88voxvBGFvrijMkjdqeB2XU74fE5igYxvohntq4cUHvwFMWz43"
+   },
+   {
+    "account": "hrbrcusta4",
+    "role": "active",
+    "index": 4,
+    "public_key": "PUB_K1_59ot6SBPfKJueyszRxZR54ydrM34pKLAmWi6mJoNaBBJiTW524"
+   },
+   {
+    "account": "hrbrcusta5",
+    "role": "owner",
+    "index": 105,
+    "public_key": "PUB_K1_7U6WVP1AgDxgeEGaVzJT2R8GwdWrMAWUaphyFCWghPCrbEE5iX"
+   },
+   {
+    "account": "hrbrcusta5",
+    "role": "active",
+    "index": 5,
+    "public_key": "PUB_K1_6vTLu79Q7GYRTyEx6wBx8iKyntYCEyXSYyNWD1uguJL7pwHUod"
+   },
+   {
+    "account": "hrbrcustb1",
+    "role": "owner",
+    "index": 106,
+    "public_key": "PUB_K1_8Q2JDWfLkEeb9jhLWdExqxVpRKPCmNuTpa9FKcbW8sbU4hjudz"
+   },
+   {
+    "account": "hrbrcustb1",
+    "role": "active",
+    "index": 6,
+    "public_key": "PUB_K1_6pNQrWQXfJwr67kvG4GZfRxETow5hVbdRrTpMA8JorT5xuJDnt"
+   },
+   {
+    "account": "hrbrcustb2",
+    "role": "owner",
+    "index": 107,
+    "public_key": "PUB_K1_6YoJHvZXHavAGjTbjhizjBrPZ3VXBPmjLYPPMoubyoYD4uvG4z"
+   },
+   {
+    "account": "hrbrcustb2",
+    "role": "active",
+    "index": 7,
+    "public_key": "PUB_K1_6hYGUgm42cFab6EXhww5ivjLNHHbxhKGnesHRoDkRkDKNNNmYi"
+   },
+   {
+    "account": "hrbrcustb3",
+    "role": "owner",
+    "index": 108,
+    "public_key": "PUB_K1_5Eoo35TzCPwtTbh9LB2xAv2XVW11CdqKkw2CJ3xe1KXKm3iVmN"
+   },
+   {
+    "account": "hrbrcustb3",
+    "role": "active",
+    "index": 8,
+    "public_key": "PUB_K1_6RnsH1tWEJakv9YcPxzQZMHdELJCShTDGd4zSd2WVhJoVyravq"
+   },
+   {
+    "account": "hrbrcustb4",
+    "role": "owner",
+    "index": 109,
+    "public_key": "PUB_K1_75CQCEgsNry8tjiYciCV5zvwG6FD3NvH5MYA5zgsQGUQ7MDxAy"
+   },
+   {
+    "account": "hrbrcustb4",
+    "role": "active",
+    "index": 9,
+    "public_key": "PUB_K1_8QbigT78woRhQYuYw4Q3jeEikCDYcFHXW4KGFEmvEDD4LyfP51"
+   },
+   {
+    "account": "hrbrcustb5",
+    "role": "owner",
+    "index": 110,
+    "public_key": "PUB_K1_88vdTGHCURbppuF2Q2CXu4MDMx6DaWiSLn8Wd1ugfvVo38EAhz"
+   },
+   {
+    "account": "hrbrcustb5",
+    "role": "active",
+    "index": 10,
+    "public_key": "PUB_K1_6VQdX5n91vnDKcDX8isJEumPdmazQicNEGnDk1QUV9tSUxVKdx"
+   },
+   {
+    "account": "hrbrcustc1",
+    "role": "owner",
+    "index": 111,
+    "public_key": "PUB_K1_4u3VuxievApsVuM2wsU4Kbu7bSCTgFbibwFMb6EMctJcPQ3o2b"
+   },
+   {
+    "account": "hrbrcustc1",
+    "role": "active",
+    "index": 11,
+    "public_key": "PUB_K1_6qATLPcoZCaPA83XHhoRnEzgpFUNshQzmqP94hTTVyUzELUMUV"
+   },
+   {
+    "account": "hrbrcustc2",
+    "role": "owner",
+    "index": 112,
+    "public_key": "PUB_K1_6ZrWsqhZKPq1tGovnvJ5wNvJWVbYt9upLnBbsSCFinTMXGspuR"
+   },
+   {
+    "account": "hrbrcustc2",
+    "role": "active",
+    "index": 12,
+    "public_key": "PUB_K1_81eaRq3ZAMJiEmUZvzoCfYRYcgKgxtG9Ffx5q1VDcqsgvdtMxi"
+   },
+   {
+    "account": "hrbrcustc3",
+    "role": "owner",
+    "index": 113,
+    "public_key": "PUB_K1_5h8w75kxRr8kfmQMAyh1EoRoyVM3s18nW5s1x1S3Pmnd4hCwpF"
+   },
+   {
+    "account": "hrbrcustc3",
+    "role": "active",
+    "index": 13,
+    "public_key": "PUB_K1_71TwzaJjyku5jTNEiHBjhnVGqeLojB268RdYCY7aBUzPF9MtTb"
+   },
+   {
+    "account": "hrbrcustc4",
+    "role": "owner",
+    "index": 114,
+    "public_key": "PUB_K1_5YZWH8mN3njFivrvmctHmURRVQvPs15rJn8XYB4eymkwQ5p7Ye"
+   },
+   {
+    "account": "hrbrcustc4",
+    "role": "active",
+    "index": 14,
+    "public_key": "PUB_K1_85s2oxUtVQZ6Cfp8mQiaP7DcmZQUkjzRRPBkoK3REWnxwsNirg"
+   },
+   {
+    "account": "hrbrcustc5",
+    "role": "owner",
+    "index": 115,
+    "public_key": "PUB_K1_62Loom9v3RTjbQCZbTijKzc7B7HQGdTHtVL5rZnjSsW7UoUQ9X"
+   },
+   {
+    "account": "hrbrcustc5",
+    "role": "active",
+    "index": 15,
+    "public_key": "PUB_K1_6de5ViZvzsG2Dk1T4ArcFgik9iy2Vkkx2GQBm6wu8SpfHEefqr"
+   },
+   {
+    "account": "hrbrcustd1",
+    "role": "owner",
+    "index": 116,
+    "public_key": "PUB_K1_691WDUPi3W4oLLCJc13i5Z73eAybmNQLq2a3RNjUTqZ13UAdqB"
+   },
+   {
+    "account": "hrbrcustd1",
+    "role": "active",
+    "index": 16,
+    "public_key": "PUB_K1_6kKLEsWbQBWYB9s5yzgDVdhnBDNFzuukb93iWEz57tDgTQKk9c"
+   },
+   {
+    "account": "hrbrcustd2",
+    "role": "owner",
+    "index": 117,
+    "public_key": "PUB_K1_5FopSeWjhES4CjUcG9748mvC5MA9hZUtRwDnxGwdFMTYwweyjX"
+   },
+   {
+    "account": "hrbrcustd2",
+    "role": "active",
+    "index": 17,
+    "public_key": "PUB_K1_8ZkZpii2ZNz2GDW8tbo8G7ZXfhsUHAFHpg5ATJCGwEauAUFgNQ"
+   },
+   {
+    "account": "hrbrcustd3",
+    "role": "owner",
+    "index": 118,
+    "public_key": "PUB_K1_74vR9yqLKjJUS2WHRhY8xggEdXuYwGWBEQAsCwNZ4z2sD2pW5e"
+   },
+   {
+    "account": "hrbrcustd3",
+    "role": "active",
+    "index": 18,
+    "public_key": "PUB_K1_7MGCM76LtUdun4sbF6NnJTBjxvVp4Ni2uXHkW94sSMqFmK1RWv"
+   },
+   {
+    "account": "hrbrcustd4",
+    "role": "owner",
+    "index": 119,
+    "public_key": "PUB_K1_8eaxdSyiPcSyCXttGczGVZjy7jx5WwuScrsGu4JKvEFVSyvkyF"
+   },
+   {
+    "account": "hrbrcustd4",
+    "role": "active",
+    "index": 19,
+    "public_key": "PUB_K1_79itgmnmzGt319vDhp91zkrRAL3CpBxxKXmqGeARnEJdcSQRG5"
+   },
+   {
+    "account": "hrbrcustd5",
+    "role": "owner",
+    "index": 120,
+    "public_key": "PUB_K1_87cQxMtdA1vBhdEuBBwYj3WEkBJxZtbDCp9URrDF1RzdfWxmfB"
+   },
+   {
+    "account": "hrbrcustd5",
+    "role": "active",
+    "index": 20,
+    "public_key": "PUB_K1_6Gjkw4eRSBojvC6MSm3UxLEj8h8MtVqyJnbtWH8DkiM3cbQmfu"
+   },
+   {
+    "account": "hrbrcusttest",
+    "role": "test",
+    "index": 99,
+    "public_key": "PUB_K1_8QjSM4W86oxCRSEjSRX3ytS4MUwud5ed28c3kNUsV2wN7qAjcZ"
+   }
+  ],
+  "test_private_key_hex": "2efbf28a4c45b4102437a793b7e8f18173e230db68950c16142f0f30c55380b3"
+ },
+ "order_changed_first_two": {
+  "entropy": "461049a690d035fe7cefd96328e2cf7c172c5302f40939f070b1ae426a555501",
+  "A1_active": "PUB_K1_6F8z6Yg7F3GJKvv81Yn28aKniFM6JeTxxxp2G2HGq3i5qaqrC9"
+ },
+ "salt_v2": {
+  "entropy": "c52abb52c67de7fa7d5c0892268de8ce688799404725d31af5b73cf2861e95ca",
+  "A1_active": "PUB_K1_5hwJdxQ37FAGoF4JQde8zSfz6qt3i6JeWL5CZqAaRjD5SMaCap"
+ },
+ "standard": {
+  "bip39_zero_entropy_32": {
+   "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+   "seed_trezor": "bda85446c68413707090a52022edd26a1c9462295029f2e60cd7c4f2bbd3097170af7a4d73245cafa9c3cca8d561a7c3de6f5d4a10be8ed2a5e608d68f92fcc8"
+  },
+  "bip32_vector1": {
+   "seed": "000102030405060708090a0b0c0d0e0f",
+   "master_private": "e8f32e723decf4051aefac8e2c93c9c5b214313817cdb01a1494b917c8436b35",
+   "m/0'/1/2'": "cbce0d719ecf7431d88e6a89fa1483e02e35092af60c042b1df2ff59fa424dca",
+   "m/0'/1/2'/2/1000000000": "471b76e389e528d6de6d816857e012c5455051cad6660850e58372a6c3e6e7c8"
+  }
+ }
+}

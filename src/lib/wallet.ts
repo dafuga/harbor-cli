@@ -150,7 +150,7 @@ export async function importWalletKey(name: string, input: Buffer, solana: boole
   }
 }
 
-async function decryptVerifiedKey(
+export async function decryptVerifiedKey(
   record: Extract<StoredKey, {storage: 'encrypted'}>, password: Buffer,
 ): Promise<Buffer> {
   const secret = await decryptKey(record, password)
