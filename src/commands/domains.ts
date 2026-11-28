@@ -11,6 +11,8 @@ interface DomainAction {
   action: string
   fields: Field[]
   signerField?: string
+  /** Overrides the domain's contract for actions that live elsewhere. */
+  contract?: string
 }
 
 interface SystemUiDefinition {
@@ -94,7 +96,7 @@ function addDomainAction(root: Command, contractDefault: string, spec: DomainAct
   for (const field of spec.fields) {
     cmd = cmd.argument(`<${fieldName(field)}>`)
   }
-  cmd.option('-c, --contract <account>', 'contract account', contractDefault)
+  cmd.option('-c, --contract <account>', 'contract account', spec.contract ?? contractDefault)
   addTxOptions(cmd).action(async (...args: unknown[]) => {
     const options = actionOptions(args)
     const values = args.slice(0, -1) as string[]
@@ -137,8 +139,8 @@ export function createChatCommand(): Command {
     {command: 'set-policy', action: 'setpolicy', fields: ['actor', ['conversation_id', 'number'], ['open_posting', 'boolean']], signerField: 'actor'},
     {command: 'post', action: 'post', fields: ['sender', ['conversation_id', 'number'], 'encrypted_hash', ['storage_object_id', 'number'], 'key_hash', 'reply_to_hash'], signerField: 'sender'},
     {command: 'delete-message', action: 'delmsg', fields: ['actor', ['message_id', 'number']], signerField: 'actor'},
-    {command: 'vouch', action: 'vouch', fields: ['referrer', 'account'], signerField: 'referrer'},
-    {command: 'flag-bot', action: 'flagbot', fields: ['reporter', 'account'], signerField: 'reporter'},
+    {command: 'vouch', action: 'vouch', fields: ['referrer', 'account'], signerField: 'referrer', contract: 'harborid'},
+    {command: 'flag-bot', action: 'flagbot', fields: ['reporter', 'account'], signerField: 'reporter', contract: 'harborid'},
   ])
 }
 
