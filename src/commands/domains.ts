@@ -104,7 +104,7 @@ function addDomainAction(root: Command, contractDefault: string, spec: DomainAct
       spec.fields.map((field, index) => [fieldName(field), parseField(values[index], fieldType(field))])
     )
     const signer = spec.signerField ? String(data[spec.signerField]) : undefined
-    await pushJsonAction(String(options.contract), spec.action, data, {...options, actor: String(options.actor ?? signer)})
+    await pushJsonAction(String(options.contract), spec.action, data, {...options, actor: String(options.actor ?? signer ?? options.contract)})
   })
 }
 
@@ -187,7 +187,7 @@ export function createAuditCommand(): Command {
     {command: 'configure', action: 'setparams', fields: ['token_symbol', 'base_reward', 'dapp_contract', ['max_metadata_size', 'number'], ['min_verifier_votes', 'number']]},
     {command: 'fund', action: 'fundreward', fields: ['from', 'quantity'], signerField: 'from'},
     {command: 'report', action: 'reportbug', fields: ['auditor', 'dapp', 'report_hash', 'metadata'], signerField: 'auditor'},
-    {command: 'assign', action: 'assignverifs', fields: ['owner', ['report_id', 'number'], ['verifiers', 'json']], signerField: 'owner'},
+    {command: 'assign', action: 'assignverifs', fields: ['owner', ['report_id', 'number'], ['verifiers', 'json']]},
     {command: 'verify', action: 'verifybug', fields: ['verifier', ['report_id', 'number'], ['severity', 'number'], ['accepted', 'boolean']], signerField: 'verifier'},
     {command: 'finalize', action: 'finalizebug', fields: [['report_id', 'number']]},
     {command: 'claim', action: 'claim', fields: ['owner', 'quantity'], signerField: 'owner'},
@@ -205,9 +205,10 @@ export function createPowerupCommand(): Command {
 export function createGovCommand(): Command {
   return domain('gov', 'Manage Harbor governance', 'harborgov', [
     {command: 'configure', action: 'setparams', fields: ['token_symbol', 'token_contract', 'system_contract', ['popular_threshold_bps', 'number'], ['quorum_bps', 'number'], ['max_title_size', 'number'], ['max_metadata_size', 'number']]},
+    {command: 'set-timing', action: 'settiming', fields: [['min_voting_sec', 'number'], ['delay_sec', 'number'], ['window_sec', 'number']]},
     {command: 'propose', action: 'propose', fields: ['proposer', 'title', 'metadata', ['expires_sec', 'number']], signerField: 'proposer'},
     {command: 'vote', action: 'vote', fields: ['voter', ['proposal_id', 'number'], ['approve', 'boolean'], 'quantity'], signerField: 'voter'},
-    {command: 'expire', action: 'expire', fields: [['proposal_id', 'number']]},
+    {command: 'expire', description: 'Close voting and count the votes', action: 'expire', fields: [['proposal_id', 'number']]},
     {command: 'accept', action: 'accept', fields: ['bp', ['proposal_id', 'number']], signerField: 'bp'},
     {command: 'reclaim', action: 'reclaim', fields: ['voter', ['proposal_id', 'number']], signerField: 'voter'},
   ])
